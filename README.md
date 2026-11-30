@@ -1,6 +1,6 @@
 #   SOC Hands On Investigations & DFIR Portfolio
  
-A hands-on SOC / DFIR investigation portfolio showcasing real-world style lab investigations and Capture The Flag (CTF) challenges.
+A hands on SOC / DFIR investigation portfolio showcasing real world style lab investigations and Capture The Flag (CTF) challenges.
 Focused on SIEM alert triage, phishing analysis, malware analysis, endpoint detection, and network traffic analysis.
 
 Built to demonstrate practical SOC Analyst L1/L2 and DFIR skills.
@@ -34,6 +34,7 @@ Each investigation focuses on:
 ### Network & Traffic Analysis
 + Wireshark
 + Tcpdump
++ Brim
 
 ### Malware & Sandbox Analysis
 
@@ -80,8 +81,7 @@ Each investigation focuses on:
 + Incident Documentation
 + MITRE ATT&CK Mapping
 
-# Author
-
-RUTHRAN-SEC |
-SOC Analyst | DFIR Enthusiast | Blue Team
-Hands-on Learning | Continuous Development
+## Author
+#### RUTHRAN-SEC
+**SOC Analyst | DFIR Enthusiast | Blue Team**
+**Hands on Learning | Continuous Development**
