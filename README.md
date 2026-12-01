@@ -182,8 +182,8 @@ CyberChef
 
 ## About the Author
 
-**RUTHRAN-SEC**: Cyber Security Enthusiast | SOC Analyst | DFIR | Cloud & AI Security | Blue Team  
-
-Continuously building practical detection and investigation skills. This repository is updated as new labs and challenges are completed.
+#### RUTHRAN-SEC
+**Cyber Security Enthusiast | SOC Analyst | DFIR | Cloud & AI Security | Blue Team**
+> Continuously building practical detection and investigation skills. This repository is updated week.
 
 [GitHub Profile](https://github.com/RUTHRAN-SEC)
